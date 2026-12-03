@@ -1,0 +1,841 @@
+date,window,theme,source,platform,count,one_star
+2026-02-24,pre,Sign-in codes late,ticket,web,47,
+2026-02-24,pre,Sign-in codes late,ticket,iOS,41,
+2026-02-24,pre,Sign-in codes late,ticket,Android,30,
+2026-02-25,pre,Sign-in codes late,ticket,web,47,
+2026-02-25,pre,Sign-in codes late,ticket,iOS,41,
+2026-02-25,pre,Sign-in codes late,ticket,Android,29,
+2026-02-26,pre,Sign-in codes late,ticket,web,47,
+2026-02-26,pre,Sign-in codes late,ticket,iOS,41,
+2026-02-26,pre,Sign-in codes late,ticket,Android,29,
+2026-02-27,pre,Sign-in codes late,ticket,web,47,
+2026-02-27,pre,Sign-in codes late,ticket,iOS,41,
+2026-02-27,pre,Sign-in codes late,ticket,Android,29,
+2026-02-28,pre,Sign-in codes late,ticket,web,47,
+2026-02-28,pre,Sign-in codes late,ticket,iOS,41,
+2026-02-28,pre,Sign-in codes late,ticket,Android,29,
+2026-03-01,pre,Sign-in codes late,ticket,web,47,
+2026-03-01,pre,Sign-in codes late,ticket,iOS,41,
+2026-03-01,pre,Sign-in codes late,ticket,Android,29,
+2026-03-02,pre,Sign-in codes late,ticket,web,47,
+2026-03-02,pre,Sign-in codes late,ticket,iOS,41,
+2026-03-02,pre,Sign-in codes late,ticket,Android,29,
+2026-02-24,pre,Sign-in codes late,review,web,12,5
+2026-02-24,pre,Sign-in codes late,review,iOS,11,5
+2026-02-24,pre,Sign-in codes late,review,Android,7,3
+2026-02-25,pre,Sign-in codes late,review,web,12,5
+2026-02-25,pre,Sign-in codes late,review,iOS,11,5
+2026-02-25,pre,Sign-in codes late,review,Android,7,3
+2026-02-26,pre,Sign-in codes late,review,web,12,5
+2026-02-26,pre,Sign-in codes late,review,iOS,11,5
+2026-02-26,pre,Sign-in codes late,review,Android,7,3
+2026-02-27,pre,Sign-in codes late,review,web,12,5
+2026-02-27,pre,Sign-in codes late,review,iOS,11,5
+2026-02-27,pre,Sign-in codes late,review,Android,7,3
+2026-02-28,pre,Sign-in codes late,review,web,12,5
+2026-02-28,pre,Sign-in codes late,review,iOS,11,5
+2026-02-28,pre,Sign-in codes late,review,Android,7,3
+2026-03-01,pre,Sign-in codes late,review,web,12,5
+2026-03-01,pre,Sign-in codes late,review,iOS,11,5
+2026-03-01,pre,Sign-in codes late,review,Android,7,3
+2026-03-02,pre,Sign-in codes late,review,web,12,5
+2026-03-02,pre,Sign-in codes late,review,iOS,11,4
+2026-03-02,pre,Sign-in codes late,review,Android,7,3
+2026-03-03,post,Sign-in codes late,ticket,web,392,
+2026-03-03,post,Sign-in codes late,ticket,iOS,343,
+2026-03-03,post,Sign-in codes late,ticket,Android,245,
+2026-03-04,post,Sign-in codes late,ticket,web,364,
+2026-03-04,post,Sign-in codes late,ticket,iOS,319,
+2026-03-04,post,Sign-in codes late,ticket,Android,227,
+2026-03-05,post,Sign-in codes late,ticket,web,308,
+2026-03-05,post,Sign-in codes late,ticket,iOS,270,
+2026-03-05,post,Sign-in codes late,ticket,Android,192,
+2026-03-06,post,Sign-in codes late,ticket,web,280,
+2026-03-06,post,Sign-in codes late,ticket,iOS,245,
+2026-03-06,post,Sign-in codes late,ticket,Android,175,
+2026-03-07,post,Sign-in codes late,ticket,web,224,
+2026-03-07,post,Sign-in codes late,ticket,iOS,196,
+2026-03-07,post,Sign-in codes late,ticket,Android,140,
+2026-03-08,post,Sign-in codes late,ticket,web,196,
+2026-03-08,post,Sign-in codes late,ticket,iOS,172,
+2026-03-08,post,Sign-in codes late,ticket,Android,122,
+2026-03-09,post,Sign-in codes late,ticket,web,196,
+2026-03-09,post,Sign-in codes late,ticket,iOS,172,
+2026-03-09,post,Sign-in codes late,ticket,Android,122,
+2026-03-03,post,Sign-in codes late,review,web,104,66
+2026-03-03,post,Sign-in codes late,review,iOS,91,57
+2026-03-03,post,Sign-in codes late,review,Android,65,41
+2026-03-04,post,Sign-in codes late,review,web,97,61
+2026-03-04,post,Sign-in codes late,review,iOS,84,53
+2026-03-04,post,Sign-in codes late,review,Android,60,38
+2026-03-05,post,Sign-in codes late,review,web,82,52
+2026-03-05,post,Sign-in codes late,review,iOS,71,45
+2026-03-05,post,Sign-in codes late,review,Android,51,32
+2026-03-06,post,Sign-in codes late,review,web,74,47
+2026-03-06,post,Sign-in codes late,review,iOS,65,41
+2026-03-06,post,Sign-in codes late,review,Android,47,29
+2026-03-07,post,Sign-in codes late,review,web,60,38
+2026-03-07,post,Sign-in codes late,review,iOS,52,33
+2026-03-07,post,Sign-in codes late,review,Android,37,23
+2026-03-08,post,Sign-in codes late,review,web,52,33
+2026-03-08,post,Sign-in codes late,review,iOS,46,29
+2026-03-08,post,Sign-in codes late,review,Android,32,20
+2026-03-09,post,Sign-in codes late,review,web,52,33
+2026-03-09,post,Sign-in codes late,review,iOS,46,29
+2026-03-09,post,Sign-in codes late,review,Android,32,20
+2026-02-24,pre,Refund status unclear,ticket,web,139,
+2026-02-24,pre,Refund status unclear,ticket,iOS,92,
+2026-02-24,pre,Refund status unclear,ticket,Android,77,
+2026-02-25,pre,Refund status unclear,ticket,web,138,
+2026-02-25,pre,Refund status unclear,ticket,iOS,92,
+2026-02-25,pre,Refund status unclear,ticket,Android,77,
+2026-02-26,pre,Refund status unclear,ticket,web,138,
+2026-02-26,pre,Refund status unclear,ticket,iOS,92,
+2026-02-26,pre,Refund status unclear,ticket,Android,77,
+2026-02-27,pre,Refund status unclear,ticket,web,138,
+2026-02-27,pre,Refund status unclear,ticket,iOS,92,
+2026-02-27,pre,Refund status unclear,ticket,Android,77,
+2026-02-28,pre,Refund status unclear,ticket,web,138,
+2026-02-28,pre,Refund status unclear,ticket,iOS,92,
+2026-02-28,pre,Refund status unclear,ticket,Android,77,
+2026-03-01,pre,Refund status unclear,ticket,web,138,
+2026-03-01,pre,Refund status unclear,ticket,iOS,92,
+2026-03-01,pre,Refund status unclear,ticket,Android,77,
+2026-03-02,pre,Refund status unclear,ticket,web,138,
+2026-03-02,pre,Refund status unclear,ticket,iOS,92,
+2026-03-02,pre,Refund status unclear,ticket,Android,77,
+2026-02-24,pre,Refund status unclear,review,web,25,9
+2026-02-24,pre,Refund status unclear,review,iOS,16,6
+2026-02-24,pre,Refund status unclear,review,Android,14,5
+2026-02-25,pre,Refund status unclear,review,web,25,9
+2026-02-25,pre,Refund status unclear,review,iOS,16,6
+2026-02-25,pre,Refund status unclear,review,Android,14,5
+2026-02-26,pre,Refund status unclear,review,web,24,9
+2026-02-26,pre,Refund status unclear,review,iOS,16,6
+2026-02-26,pre,Refund status unclear,review,Android,14,5
+2026-02-27,pre,Refund status unclear,review,web,24,9
+2026-02-27,pre,Refund status unclear,review,iOS,16,6
+2026-02-27,pre,Refund status unclear,review,Android,14,5
+2026-02-28,pre,Refund status unclear,review,web,24,9
+2026-02-28,pre,Refund status unclear,review,iOS,16,6
+2026-02-28,pre,Refund status unclear,review,Android,14,5
+2026-03-01,pre,Refund status unclear,review,web,24,9
+2026-03-01,pre,Refund status unclear,review,iOS,16,6
+2026-03-01,pre,Refund status unclear,review,Android,14,5
+2026-03-02,pre,Refund status unclear,review,web,24,9
+2026-03-02,pre,Refund status unclear,review,iOS,16,6
+2026-03-02,pre,Refund status unclear,review,Android,14,5
+2026-03-03,post,Refund status unclear,ticket,web,148,
+2026-03-03,post,Refund status unclear,ticket,iOS,99,
+2026-03-03,post,Refund status unclear,ticket,Android,82,
+2026-03-04,post,Refund status unclear,ticket,web,148,
+2026-03-04,post,Refund status unclear,ticket,iOS,99,
+2026-03-04,post,Refund status unclear,ticket,Android,82,
+2026-03-05,post,Refund status unclear,ticket,web,148,
+2026-03-05,post,Refund status unclear,ticket,iOS,99,
+2026-03-05,post,Refund status unclear,ticket,Android,82,
+2026-03-06,post,Refund status unclear,ticket,web,148,
+2026-03-06,post,Refund status unclear,ticket,iOS,99,
+2026-03-06,post,Refund status unclear,ticket,Android,82,
+2026-03-07,post,Refund status unclear,ticket,web,148,
+2026-03-07,post,Refund status unclear,ticket,iOS,98,
+2026-03-07,post,Refund status unclear,ticket,Android,82,
+2026-03-08,post,Refund status unclear,ticket,web,148,
+2026-03-08,post,Refund status unclear,ticket,iOS,98,
+2026-03-08,post,Refund status unclear,ticket,Android,82,
+2026-03-09,post,Refund status unclear,ticket,web,148,
+2026-03-09,post,Refund status unclear,ticket,iOS,98,
+2026-03-09,post,Refund status unclear,ticket,Android,82,
+2026-03-03,post,Refund status unclear,review,web,27,10
+2026-03-03,post,Refund status unclear,review,iOS,18,7
+2026-03-03,post,Refund status unclear,review,Android,15,6
+2026-03-04,post,Refund status unclear,review,web,27,10
+2026-03-04,post,Refund status unclear,review,iOS,18,7
+2026-03-04,post,Refund status unclear,review,Android,15,6
+2026-03-05,post,Refund status unclear,review,web,27,10
+2026-03-05,post,Refund status unclear,review,iOS,18,7
+2026-03-05,post,Refund status unclear,review,Android,15,6
+2026-03-06,post,Refund status unclear,review,web,27,10
+2026-03-06,post,Refund status unclear,review,iOS,18,7
+2026-03-06,post,Refund status unclear,review,Android,15,6
+2026-03-07,post,Refund status unclear,review,web,27,10
+2026-03-07,post,Refund status unclear,review,iOS,18,7
+2026-03-07,post,Refund status unclear,review,Android,15,6
+2026-03-08,post,Refund status unclear,review,web,27,10
+2026-03-08,post,Refund status unclear,review,iOS,18,7
+2026-03-08,post,Refund status unclear,review,Android,15,6
+2026-03-09,post,Refund status unclear,review,web,27,10
+2026-03-09,post,Refund status unclear,review,iOS,18,7
+2026-03-09,post,Refund status unclear,review,Android,15,5
+2026-02-24,pre,State add-on pricing,ticket,web,129,
+2026-02-24,pre,State add-on pricing,ticket,iOS,59,
+2026-02-24,pre,State add-on pricing,ticket,Android,47,
+2026-02-25,pre,State add-on pricing,ticket,web,129,
+2026-02-25,pre,State add-on pricing,ticket,iOS,59,
+2026-02-25,pre,State add-on pricing,ticket,Android,47,
+2026-02-26,pre,State add-on pricing,ticket,web,129,
+2026-02-26,pre,State add-on pricing,ticket,iOS,58,
+2026-02-26,pre,State add-on pricing,ticket,Android,47,
+2026-02-27,pre,State add-on pricing,ticket,web,129,
+2026-02-27,pre,State add-on pricing,ticket,iOS,58,
+2026-02-27,pre,State add-on pricing,ticket,Android,47,
+2026-02-28,pre,State add-on pricing,ticket,web,129,
+2026-02-28,pre,State add-on pricing,ticket,iOS,58,
+2026-02-28,pre,State add-on pricing,ticket,Android,47,
+2026-03-01,pre,State add-on pricing,ticket,web,129,
+2026-03-01,pre,State add-on pricing,ticket,iOS,58,
+2026-03-01,pre,State add-on pricing,ticket,Android,47,
+2026-03-02,pre,State add-on pricing,ticket,web,129,
+2026-03-02,pre,State add-on pricing,ticket,iOS,58,
+2026-03-02,pre,State add-on pricing,ticket,Android,47,
+2026-02-24,pre,State add-on pricing,review,web,23,8
+2026-02-24,pre,State add-on pricing,review,iOS,11,4
+2026-02-24,pre,State add-on pricing,review,Android,8,3
+2026-02-25,pre,State add-on pricing,review,web,23,8
+2026-02-25,pre,State add-on pricing,review,iOS,11,4
+2026-02-25,pre,State add-on pricing,review,Android,8,3
+2026-02-26,pre,State add-on pricing,review,web,23,8
+2026-02-26,pre,State add-on pricing,review,iOS,11,3
+2026-02-26,pre,State add-on pricing,review,Android,8,3
+2026-02-27,pre,State add-on pricing,review,web,23,8
+2026-02-27,pre,State add-on pricing,review,iOS,10,3
+2026-02-27,pre,State add-on pricing,review,Android,8,3
+2026-02-28,pre,State add-on pricing,review,web,23,8
+2026-02-28,pre,State add-on pricing,review,iOS,10,3
+2026-02-28,pre,State add-on pricing,review,Android,8,3
+2026-03-01,pre,State add-on pricing,review,web,23,8
+2026-03-01,pre,State add-on pricing,review,iOS,10,3
+2026-03-01,pre,State add-on pricing,review,Android,8,3
+2026-03-02,pre,State add-on pricing,review,web,23,8
+2026-03-02,pre,State add-on pricing,review,iOS,10,3
+2026-03-02,pre,State add-on pricing,review,Android,8,3
+2026-03-03,post,State add-on pricing,ticket,web,134,
+2026-03-03,post,State add-on pricing,ticket,iOS,61,
+2026-03-03,post,State add-on pricing,ticket,Android,48,
+2026-03-04,post,State add-on pricing,ticket,web,134,
+2026-03-04,post,State add-on pricing,ticket,iOS,61,
+2026-03-04,post,State add-on pricing,ticket,Android,48,
+2026-03-05,post,State add-on pricing,ticket,web,134,
+2026-03-05,post,State add-on pricing,ticket,iOS,61,
+2026-03-05,post,State add-on pricing,ticket,Android,48,
+2026-03-06,post,State add-on pricing,ticket,web,134,
+2026-03-06,post,State add-on pricing,ticket,iOS,61,
+2026-03-06,post,State add-on pricing,ticket,Android,48,
+2026-03-07,post,State add-on pricing,ticket,web,134,
+2026-03-07,post,State add-on pricing,ticket,iOS,61,
+2026-03-07,post,State add-on pricing,ticket,Android,48,
+2026-03-08,post,State add-on pricing,ticket,web,134,
+2026-03-08,post,State add-on pricing,ticket,iOS,61,
+2026-03-08,post,State add-on pricing,ticket,Android,48,
+2026-03-09,post,State add-on pricing,ticket,web,133,
+2026-03-09,post,State add-on pricing,ticket,iOS,61,
+2026-03-09,post,State add-on pricing,ticket,Android,48,
+2026-03-03,post,State add-on pricing,review,web,24,9
+2026-03-03,post,State add-on pricing,review,iOS,11,4
+2026-03-03,post,State add-on pricing,review,Android,8,3
+2026-03-04,post,State add-on pricing,review,web,24,9
+2026-03-04,post,State add-on pricing,review,iOS,11,4
+2026-03-04,post,State add-on pricing,review,Android,8,3
+2026-03-05,post,State add-on pricing,review,web,24,9
+2026-03-05,post,State add-on pricing,review,iOS,11,4
+2026-03-05,post,State add-on pricing,review,Android,8,3
+2026-03-06,post,State add-on pricing,review,web,24,9
+2026-03-06,post,State add-on pricing,review,iOS,11,4
+2026-03-06,post,State add-on pricing,review,Android,8,3
+2026-03-07,post,State add-on pricing,review,web,24,9
+2026-03-07,post,State add-on pricing,review,iOS,11,4
+2026-03-07,post,State add-on pricing,review,Android,8,3
+2026-03-08,post,State add-on pricing,review,web,24,8
+2026-03-08,post,State add-on pricing,review,iOS,11,4
+2026-03-08,post,State add-on pricing,review,Android,8,3
+2026-03-09,post,State add-on pricing,review,web,23,8
+2026-03-09,post,State add-on pricing,review,iOS,11,4
+2026-03-09,post,State add-on pricing,review,Android,8,3
+2026-02-24,pre,W-2 photo upload,ticket,web,0,
+2026-02-24,pre,W-2 photo upload,ticket,iOS,0,
+2026-02-24,pre,W-2 photo upload,ticket,Android,6,
+2026-02-25,pre,W-2 photo upload,ticket,web,0,
+2026-02-25,pre,W-2 photo upload,ticket,iOS,0,
+2026-02-25,pre,W-2 photo upload,ticket,Android,6,
+2026-02-26,pre,W-2 photo upload,ticket,web,0,
+2026-02-26,pre,W-2 photo upload,ticket,iOS,0,
+2026-02-26,pre,W-2 photo upload,ticket,Android,6,
+2026-02-27,pre,W-2 photo upload,ticket,web,0,
+2026-02-27,pre,W-2 photo upload,ticket,iOS,0,
+2026-02-27,pre,W-2 photo upload,ticket,Android,6,
+2026-02-28,pre,W-2 photo upload,ticket,web,0,
+2026-02-28,pre,W-2 photo upload,ticket,iOS,0,
+2026-02-28,pre,W-2 photo upload,ticket,Android,6,
+2026-03-01,pre,W-2 photo upload,ticket,web,0,
+2026-03-01,pre,W-2 photo upload,ticket,iOS,0,
+2026-03-01,pre,W-2 photo upload,ticket,Android,5,
+2026-03-02,pre,W-2 photo upload,ticket,web,0,
+2026-03-02,pre,W-2 photo upload,ticket,iOS,0,
+2026-03-02,pre,W-2 photo upload,ticket,Android,5,
+2026-02-24,pre,W-2 photo upload,review,web,0,0
+2026-02-24,pre,W-2 photo upload,review,iOS,0,0
+2026-02-24,pre,W-2 photo upload,review,Android,2,1
+2026-02-25,pre,W-2 photo upload,review,web,0,0
+2026-02-25,pre,W-2 photo upload,review,iOS,0,0
+2026-02-25,pre,W-2 photo upload,review,Android,2,1
+2026-02-26,pre,W-2 photo upload,review,web,0,0
+2026-02-26,pre,W-2 photo upload,review,iOS,0,0
+2026-02-26,pre,W-2 photo upload,review,Android,2,1
+2026-02-27,pre,W-2 photo upload,review,web,0,0
+2026-02-27,pre,W-2 photo upload,review,iOS,0,0
+2026-02-27,pre,W-2 photo upload,review,Android,1,1
+2026-02-28,pre,W-2 photo upload,review,web,0,0
+2026-02-28,pre,W-2 photo upload,review,iOS,0,0
+2026-02-28,pre,W-2 photo upload,review,Android,1,0
+2026-03-01,pre,W-2 photo upload,review,web,0,0
+2026-03-01,pre,W-2 photo upload,review,iOS,0,0
+2026-03-01,pre,W-2 photo upload,review,Android,1,0
+2026-03-02,pre,W-2 photo upload,review,web,0,0
+2026-03-02,pre,W-2 photo upload,review,iOS,0,0
+2026-03-02,pre,W-2 photo upload,review,Android,1,0
+2026-03-03,post,W-2 photo upload,ticket,web,0,
+2026-03-03,post,W-2 photo upload,ticket,iOS,1,
+2026-03-03,post,W-2 photo upload,ticket,Android,48,
+2026-03-04,post,W-2 photo upload,ticket,web,1,
+2026-03-04,post,W-2 photo upload,ticket,iOS,2,
+2026-03-04,post,W-2 photo upload,ticket,Android,79,
+2026-03-05,post,W-2 photo upload,ticket,web,1,
+2026-03-05,post,W-2 photo upload,ticket,iOS,2,
+2026-03-05,post,W-2 photo upload,ticket,Android,88,
+2026-03-06,post,W-2 photo upload,ticket,web,1,
+2026-03-06,post,W-2 photo upload,ticket,iOS,2,
+2026-03-06,post,W-2 photo upload,ticket,Android,96,
+2026-03-07,post,W-2 photo upload,ticket,web,1,
+2026-03-07,post,W-2 photo upload,ticket,iOS,2,
+2026-03-07,post,W-2 photo upload,ticket,Android,96,
+2026-03-08,post,W-2 photo upload,ticket,web,1,
+2026-03-08,post,W-2 photo upload,ticket,iOS,2,
+2026-03-08,post,W-2 photo upload,ticket,Android,96,
+2026-03-09,post,W-2 photo upload,ticket,web,1,
+2026-03-09,post,W-2 photo upload,ticket,iOS,2,
+2026-03-09,post,W-2 photo upload,ticket,Android,88,
+2026-03-03,post,W-2 photo upload,review,web,0,0
+2026-03-03,post,W-2 photo upload,review,iOS,0,0
+2026-03-03,post,W-2 photo upload,review,Android,11,8
+2026-03-04,post,W-2 photo upload,review,web,0,0
+2026-03-04,post,W-2 photo upload,review,iOS,0,0
+2026-03-04,post,W-2 photo upload,review,Android,19,13
+2026-03-05,post,W-2 photo upload,review,web,0,0
+2026-03-05,post,W-2 photo upload,review,iOS,1,0
+2026-03-05,post,W-2 photo upload,review,Android,20,14
+2026-03-06,post,W-2 photo upload,review,web,0,0
+2026-03-06,post,W-2 photo upload,review,iOS,1,0
+2026-03-06,post,W-2 photo upload,review,Android,22,16
+2026-03-07,post,W-2 photo upload,review,web,0,0
+2026-03-07,post,W-2 photo upload,review,iOS,1,0
+2026-03-07,post,W-2 photo upload,review,Android,22,15
+2026-03-08,post,W-2 photo upload,review,web,0,0
+2026-03-08,post,W-2 photo upload,review,iOS,1,0
+2026-03-08,post,W-2 photo upload,review,Android,21,15
+2026-03-09,post,W-2 photo upload,review,web,0,0
+2026-03-09,post,W-2 photo upload,review,iOS,1,0
+2026-03-09,post,W-2 photo upload,review,Android,20,14
+2026-02-24,pre,E-file status,ticket,web,161,
+2026-02-24,pre,E-file status,ticket,iOS,107,
+2026-02-24,pre,E-file status,ticket,Android,90,
+2026-02-25,pre,E-file status,ticket,web,161,
+2026-02-25,pre,E-file status,ticket,iOS,107,
+2026-02-25,pre,E-file status,ticket,Android,89,
+2026-02-26,pre,E-file status,ticket,web,161,
+2026-02-26,pre,E-file status,ticket,iOS,107,
+2026-02-26,pre,E-file status,ticket,Android,89,
+2026-02-27,pre,E-file status,ticket,web,161,
+2026-02-27,pre,E-file status,ticket,iOS,107,
+2026-02-27,pre,E-file status,ticket,Android,89,
+2026-02-28,pre,E-file status,ticket,web,161,
+2026-02-28,pre,E-file status,ticket,iOS,107,
+2026-02-28,pre,E-file status,ticket,Android,89,
+2026-03-01,pre,E-file status,ticket,web,161,
+2026-03-01,pre,E-file status,ticket,iOS,107,
+2026-03-01,pre,E-file status,ticket,Android,89,
+2026-03-02,pre,E-file status,ticket,web,161,
+2026-03-02,pre,E-file status,ticket,iOS,107,
+2026-03-02,pre,E-file status,ticket,Android,89,
+2026-02-24,pre,E-file status,review,web,16,4
+2026-02-24,pre,E-file status,review,iOS,11,2
+2026-02-24,pre,E-file status,review,Android,9,2
+2026-02-25,pre,E-file status,review,web,16,4
+2026-02-25,pre,E-file status,review,iOS,11,2
+2026-02-25,pre,E-file status,review,Android,9,2
+2026-02-26,pre,E-file status,review,web,16,4
+2026-02-26,pre,E-file status,review,iOS,11,2
+2026-02-26,pre,E-file status,review,Android,9,2
+2026-02-27,pre,E-file status,review,web,16,4
+2026-02-27,pre,E-file status,review,iOS,11,2
+2026-02-27,pre,E-file status,review,Android,9,2
+2026-02-28,pre,E-file status,review,web,16,4
+2026-02-28,pre,E-file status,review,iOS,11,2
+2026-02-28,pre,E-file status,review,Android,9,2
+2026-03-01,pre,E-file status,review,web,16,4
+2026-03-01,pre,E-file status,review,iOS,10,2
+2026-03-01,pre,E-file status,review,Android,9,2
+2026-03-02,pre,E-file status,review,web,16,3
+2026-03-02,pre,E-file status,review,iOS,10,2
+2026-03-02,pre,E-file status,review,Android,9,2
+2026-03-03,post,E-file status,ticket,web,167,
+2026-03-03,post,E-file status,ticket,iOS,112,
+2026-03-03,post,E-file status,ticket,Android,93,
+2026-03-04,post,E-file status,ticket,web,167,
+2026-03-04,post,E-file status,ticket,iOS,112,
+2026-03-04,post,E-file status,ticket,Android,93,
+2026-03-05,post,E-file status,ticket,web,167,
+2026-03-05,post,E-file status,ticket,iOS,112,
+2026-03-05,post,E-file status,ticket,Android,93,
+2026-03-06,post,E-file status,ticket,web,167,
+2026-03-06,post,E-file status,ticket,iOS,111,
+2026-03-06,post,E-file status,ticket,Android,93,
+2026-03-07,post,E-file status,ticket,web,167,
+2026-03-07,post,E-file status,ticket,iOS,111,
+2026-03-07,post,E-file status,ticket,Android,93,
+2026-03-08,post,E-file status,ticket,web,167,
+2026-03-08,post,E-file status,ticket,iOS,111,
+2026-03-08,post,E-file status,ticket,Android,93,
+2026-03-09,post,E-file status,ticket,web,167,
+2026-03-09,post,E-file status,ticket,iOS,111,
+2026-03-09,post,E-file status,ticket,Android,93,
+2026-03-03,post,E-file status,review,web,17,4
+2026-03-03,post,E-file status,review,iOS,11,3
+2026-03-03,post,E-file status,review,Android,10,2
+2026-03-04,post,E-file status,review,web,17,4
+2026-03-04,post,E-file status,review,iOS,11,3
+2026-03-04,post,E-file status,review,Android,9,2
+2026-03-05,post,E-file status,review,web,17,4
+2026-03-05,post,E-file status,review,iOS,11,3
+2026-03-05,post,E-file status,review,Android,9,2
+2026-03-06,post,E-file status,review,web,17,4
+2026-03-06,post,E-file status,review,iOS,11,3
+2026-03-06,post,E-file status,review,Android,9,2
+2026-03-07,post,E-file status,review,web,17,4
+2026-03-07,post,E-file status,review,iOS,11,2
+2026-03-07,post,E-file status,review,Android,9,2
+2026-03-08,post,E-file status,review,web,17,4
+2026-03-08,post,E-file status,review,iOS,11,2
+2026-03-08,post,E-file status,review,Android,9,2
+2026-03-09,post,E-file status,review,web,17,4
+2026-03-09,post,E-file status,review,iOS,11,2
+2026-03-09,post,E-file status,review,Android,9,2
+2026-02-24,pre,Payment & charges,ticket,web,130,
+2026-02-24,pre,Payment & charges,ticket,iOS,73,
+2026-02-24,pre,Payment & charges,ticket,Android,57,
+2026-02-25,pre,Payment & charges,ticket,web,130,
+2026-02-25,pre,Payment & charges,ticket,iOS,73,
+2026-02-25,pre,Payment & charges,ticket,Android,57,
+2026-02-26,pre,Payment & charges,ticket,web,130,
+2026-02-26,pre,Payment & charges,ticket,iOS,73,
+2026-02-26,pre,Payment & charges,ticket,Android,57,
+2026-02-27,pre,Payment & charges,ticket,web,130,
+2026-02-27,pre,Payment & charges,ticket,iOS,73,
+2026-02-27,pre,Payment & charges,ticket,Android,57,
+2026-02-28,pre,Payment & charges,ticket,web,130,
+2026-02-28,pre,Payment & charges,ticket,iOS,73,
+2026-02-28,pre,Payment & charges,ticket,Android,57,
+2026-03-01,pre,Payment & charges,ticket,web,130,
+2026-03-01,pre,Payment & charges,ticket,iOS,73,
+2026-03-01,pre,Payment & charges,ticket,Android,57,
+2026-03-02,pre,Payment & charges,ticket,web,130,
+2026-03-02,pre,Payment & charges,ticket,iOS,73,
+2026-03-02,pre,Payment & charges,ticket,Android,57,
+2026-02-24,pre,Payment & charges,review,web,17,5
+2026-02-24,pre,Payment & charges,review,iOS,10,3
+2026-02-24,pre,Payment & charges,review,Android,8,2
+2026-02-25,pre,Payment & charges,review,web,17,5
+2026-02-25,pre,Payment & charges,review,iOS,10,3
+2026-02-25,pre,Payment & charges,review,Android,8,2
+2026-02-26,pre,Payment & charges,review,web,17,4
+2026-02-26,pre,Payment & charges,review,iOS,10,3
+2026-02-26,pre,Payment & charges,review,Android,7,2
+2026-02-27,pre,Payment & charges,review,web,17,4
+2026-02-27,pre,Payment & charges,review,iOS,10,3
+2026-02-27,pre,Payment & charges,review,Android,7,2
+2026-02-28,pre,Payment & charges,review,web,17,4
+2026-02-28,pre,Payment & charges,review,iOS,10,3
+2026-02-28,pre,Payment & charges,review,Android,7,2
+2026-03-01,pre,Payment & charges,review,web,17,4
+2026-03-01,pre,Payment & charges,review,iOS,10,3
+2026-03-01,pre,Payment & charges,review,Android,7,2
+2026-03-02,pre,Payment & charges,review,web,17,4
+2026-03-02,pre,Payment & charges,review,iOS,10,3
+2026-03-02,pre,Payment & charges,review,Android,7,2
+2026-03-03,post,Payment & charges,ticket,web,136,
+2026-03-03,post,Payment & charges,ticket,iOS,76,
+2026-03-03,post,Payment & charges,ticket,Android,60,
+2026-03-04,post,Payment & charges,ticket,web,136,
+2026-03-04,post,Payment & charges,ticket,iOS,76,
+2026-03-04,post,Payment & charges,ticket,Android,60,
+2026-03-05,post,Payment & charges,ticket,web,136,
+2026-03-05,post,Payment & charges,ticket,iOS,76,
+2026-03-05,post,Payment & charges,ticket,Android,60,
+2026-03-06,post,Payment & charges,ticket,web,135,
+2026-03-06,post,Payment & charges,ticket,iOS,76,
+2026-03-06,post,Payment & charges,ticket,Android,60,
+2026-03-07,post,Payment & charges,ticket,web,135,
+2026-03-07,post,Payment & charges,ticket,iOS,76,
+2026-03-07,post,Payment & charges,ticket,Android,60,
+2026-03-08,post,Payment & charges,ticket,web,135,
+2026-03-08,post,Payment & charges,ticket,iOS,76,
+2026-03-08,post,Payment & charges,ticket,Android,60,
+2026-03-09,post,Payment & charges,ticket,web,135,
+2026-03-09,post,Payment & charges,ticket,iOS,76,
+2026-03-09,post,Payment & charges,ticket,Android,60,
+2026-03-03,post,Payment & charges,review,web,18,5
+2026-03-03,post,Payment & charges,review,iOS,10,3
+2026-03-03,post,Payment & charges,review,Android,8,2
+2026-03-04,post,Payment & charges,review,web,18,5
+2026-03-04,post,Payment & charges,review,iOS,10,3
+2026-03-04,post,Payment & charges,review,Android,8,2
+2026-03-05,post,Payment & charges,review,web,18,5
+2026-03-05,post,Payment & charges,review,iOS,10,3
+2026-03-05,post,Payment & charges,review,Android,8,2
+2026-03-06,post,Payment & charges,review,web,18,5
+2026-03-06,post,Payment & charges,review,iOS,10,3
+2026-03-06,post,Payment & charges,review,Android,8,2
+2026-03-07,post,Payment & charges,review,web,18,5
+2026-03-07,post,Payment & charges,review,iOS,10,3
+2026-03-07,post,Payment & charges,review,Android,8,2
+2026-03-08,post,Payment & charges,review,web,17,5
+2026-03-08,post,Payment & charges,review,iOS,10,3
+2026-03-08,post,Payment & charges,review,Android,8,2
+2026-03-09,post,Payment & charges,review,web,17,5
+2026-03-09,post,Payment & charges,review,iOS,10,3
+2026-03-09,post,Payment & charges,review,Android,8,2
+2026-02-24,pre,Account recovery,ticket,web,81,
+2026-02-24,pre,Account recovery,ticket,iOS,65,
+2026-02-24,pre,Account recovery,ticket,Android,57,
+2026-02-25,pre,Account recovery,ticket,web,81,
+2026-02-25,pre,Account recovery,ticket,iOS,65,
+2026-02-25,pre,Account recovery,ticket,Android,57,
+2026-02-26,pre,Account recovery,ticket,web,81,
+2026-02-26,pre,Account recovery,ticket,iOS,65,
+2026-02-26,pre,Account recovery,ticket,Android,57,
+2026-02-27,pre,Account recovery,ticket,web,81,
+2026-02-27,pre,Account recovery,ticket,iOS,65,
+2026-02-27,pre,Account recovery,ticket,Android,57,
+2026-02-28,pre,Account recovery,ticket,web,81,
+2026-02-28,pre,Account recovery,ticket,iOS,65,
+2026-02-28,pre,Account recovery,ticket,Android,57,
+2026-03-01,pre,Account recovery,ticket,web,81,
+2026-03-01,pre,Account recovery,ticket,iOS,65,
+2026-03-01,pre,Account recovery,ticket,Android,57,
+2026-03-02,pre,Account recovery,ticket,web,81,
+2026-03-02,pre,Account recovery,ticket,iOS,65,
+2026-03-02,pre,Account recovery,ticket,Android,56,
+2026-02-24,pre,Account recovery,review,web,10,2
+2026-02-24,pre,Account recovery,review,iOS,8,2
+2026-02-24,pre,Account recovery,review,Android,7,2
+2026-02-25,pre,Account recovery,review,web,10,2
+2026-02-25,pre,Account recovery,review,iOS,8,2
+2026-02-25,pre,Account recovery,review,Android,7,2
+2026-02-26,pre,Account recovery,review,web,9,2
+2026-02-26,pre,Account recovery,review,iOS,8,2
+2026-02-26,pre,Account recovery,review,Android,7,2
+2026-02-27,pre,Account recovery,review,web,9,2
+2026-02-27,pre,Account recovery,review,iOS,8,2
+2026-02-27,pre,Account recovery,review,Android,7,1
+2026-02-28,pre,Account recovery,review,web,9,2
+2026-02-28,pre,Account recovery,review,iOS,8,2
+2026-02-28,pre,Account recovery,review,Android,7,1
+2026-03-01,pre,Account recovery,review,web,9,2
+2026-03-01,pre,Account recovery,review,iOS,8,2
+2026-03-01,pre,Account recovery,review,Android,7,1
+2026-03-02,pre,Account recovery,review,web,9,2
+2026-03-02,pre,Account recovery,review,iOS,8,2
+2026-03-02,pre,Account recovery,review,Android,7,1
+2026-03-03,post,Account recovery,ticket,web,86,
+2026-03-03,post,Account recovery,ticket,iOS,69,
+2026-03-03,post,Account recovery,ticket,Android,60,
+2026-03-04,post,Account recovery,ticket,web,86,
+2026-03-04,post,Account recovery,ticket,iOS,69,
+2026-03-04,post,Account recovery,ticket,Android,60,
+2026-03-05,post,Account recovery,ticket,web,86,
+2026-03-05,post,Account recovery,ticket,iOS,68,
+2026-03-05,post,Account recovery,ticket,Android,60,
+2026-03-06,post,Account recovery,ticket,web,86,
+2026-03-06,post,Account recovery,ticket,iOS,68,
+2026-03-06,post,Account recovery,ticket,Android,60,
+2026-03-07,post,Account recovery,ticket,web,86,
+2026-03-07,post,Account recovery,ticket,iOS,68,
+2026-03-07,post,Account recovery,ticket,Android,60,
+2026-03-08,post,Account recovery,ticket,web,86,
+2026-03-08,post,Account recovery,ticket,iOS,68,
+2026-03-08,post,Account recovery,ticket,Android,60,
+2026-03-09,post,Account recovery,ticket,web,86,
+2026-03-09,post,Account recovery,ticket,iOS,68,
+2026-03-09,post,Account recovery,ticket,Android,60,
+2026-03-03,post,Account recovery,review,web,11,2
+2026-03-03,post,Account recovery,review,iOS,8,2
+2026-03-03,post,Account recovery,review,Android,7,2
+2026-03-04,post,Account recovery,review,web,11,2
+2026-03-04,post,Account recovery,review,iOS,8,2
+2026-03-04,post,Account recovery,review,Android,7,2
+2026-03-05,post,Account recovery,review,web,11,2
+2026-03-05,post,Account recovery,review,iOS,8,2
+2026-03-05,post,Account recovery,review,Android,7,2
+2026-03-06,post,Account recovery,review,web,11,2
+2026-03-06,post,Account recovery,review,iOS,8,2
+2026-03-06,post,Account recovery,review,Android,7,2
+2026-03-07,post,Account recovery,review,web,11,2
+2026-03-07,post,Account recovery,review,iOS,8,2
+2026-03-07,post,Account recovery,review,Android,7,2
+2026-03-08,post,Account recovery,review,web,10,2
+2026-03-08,post,Account recovery,review,iOS,8,2
+2026-03-08,post,Account recovery,review,Android,7,1
+2026-03-09,post,Account recovery,review,web,10,2
+2026-03-09,post,Account recovery,review,iOS,8,2
+2026-03-09,post,Account recovery,review,Android,7,1
+2026-02-24,pre,Deduction questions,ticket,web,119,
+2026-02-24,pre,Deduction questions,ticket,iOS,43,
+2026-02-24,pre,Deduction questions,ticket,Android,36,
+2026-02-25,pre,Deduction questions,ticket,web,118,
+2026-02-25,pre,Deduction questions,ticket,iOS,43,
+2026-02-25,pre,Deduction questions,ticket,Android,36,
+2026-02-26,pre,Deduction questions,ticket,web,118,
+2026-02-26,pre,Deduction questions,ticket,iOS,43,
+2026-02-26,pre,Deduction questions,ticket,Android,36,
+2026-02-27,pre,Deduction questions,ticket,web,118,
+2026-02-27,pre,Deduction questions,ticket,iOS,43,
+2026-02-27,pre,Deduction questions,ticket,Android,36,
+2026-02-28,pre,Deduction questions,ticket,web,118,
+2026-02-28,pre,Deduction questions,ticket,iOS,43,
+2026-02-28,pre,Deduction questions,ticket,Android,36,
+2026-03-01,pre,Deduction questions,ticket,web,118,
+2026-03-01,pre,Deduction questions,ticket,iOS,43,
+2026-03-01,pre,Deduction questions,ticket,Android,36,
+2026-03-02,pre,Deduction questions,ticket,web,118,
+2026-03-02,pre,Deduction questions,ticket,iOS,43,
+2026-03-02,pre,Deduction questions,ticket,Android,36,
+2026-02-24,pre,Deduction questions,review,web,11,2
+2026-02-24,pre,Deduction questions,review,iOS,4,1
+2026-02-24,pre,Deduction questions,review,Android,3,0
+2026-02-25,pre,Deduction questions,review,web,10,1
+2026-02-25,pre,Deduction questions,review,iOS,4,1
+2026-02-25,pre,Deduction questions,review,Android,3,0
+2026-02-26,pre,Deduction questions,review,web,10,1
+2026-02-26,pre,Deduction questions,review,iOS,4,1
+2026-02-26,pre,Deduction questions,review,Android,3,0
+2026-02-27,pre,Deduction questions,review,web,10,1
+2026-02-27,pre,Deduction questions,review,iOS,4,1
+2026-02-27,pre,Deduction questions,review,Android,3,0
+2026-02-28,pre,Deduction questions,review,web,10,1
+2026-02-28,pre,Deduction questions,review,iOS,4,1
+2026-02-28,pre,Deduction questions,review,Android,3,0
+2026-03-01,pre,Deduction questions,review,web,10,1
+2026-03-01,pre,Deduction questions,review,iOS,4,1
+2026-03-01,pre,Deduction questions,review,Android,3,0
+2026-03-02,pre,Deduction questions,review,web,10,1
+2026-03-02,pre,Deduction questions,review,iOS,4,1
+2026-03-02,pre,Deduction questions,review,Android,3,0
+2026-03-03,post,Deduction questions,ticket,web,120,
+2026-03-03,post,Deduction questions,ticket,iOS,44,
+2026-03-03,post,Deduction questions,ticket,Android,36,
+2026-03-04,post,Deduction questions,ticket,web,120,
+2026-03-04,post,Deduction questions,ticket,iOS,44,
+2026-03-04,post,Deduction questions,ticket,Android,36,
+2026-03-05,post,Deduction questions,ticket,web,120,
+2026-03-05,post,Deduction questions,ticket,iOS,44,
+2026-03-05,post,Deduction questions,ticket,Android,36,
+2026-03-06,post,Deduction questions,ticket,web,120,
+2026-03-06,post,Deduction questions,ticket,iOS,44,
+2026-03-06,post,Deduction questions,ticket,Android,36,
+2026-03-07,post,Deduction questions,ticket,web,120,
+2026-03-07,post,Deduction questions,ticket,iOS,44,
+2026-03-07,post,Deduction questions,ticket,Android,36,
+2026-03-08,post,Deduction questions,ticket,web,120,
+2026-03-08,post,Deduction questions,ticket,iOS,44,
+2026-03-08,post,Deduction questions,ticket,Android,36,
+2026-03-09,post,Deduction questions,ticket,web,120,
+2026-03-09,post,Deduction questions,ticket,iOS,44,
+2026-03-09,post,Deduction questions,ticket,Android,36,
+2026-03-03,post,Deduction questions,review,web,11,2
+2026-03-03,post,Deduction questions,review,iOS,4,1
+2026-03-03,post,Deduction questions,review,Android,3,0
+2026-03-04,post,Deduction questions,review,web,10,1
+2026-03-04,post,Deduction questions,review,iOS,4,1
+2026-03-04,post,Deduction questions,review,Android,3,0
+2026-03-05,post,Deduction questions,review,web,10,1
+2026-03-05,post,Deduction questions,review,iOS,4,1
+2026-03-05,post,Deduction questions,review,Android,3,0
+2026-03-06,post,Deduction questions,review,web,10,1
+2026-03-06,post,Deduction questions,review,iOS,4,1
+2026-03-06,post,Deduction questions,review,Android,3,0
+2026-03-07,post,Deduction questions,review,web,10,1
+2026-03-07,post,Deduction questions,review,iOS,4,1
+2026-03-07,post,Deduction questions,review,Android,3,0
+2026-03-08,post,Deduction questions,review,web,10,1
+2026-03-08,post,Deduction questions,review,iOS,4,1
+2026-03-08,post,Deduction questions,review,Android,3,0
+2026-03-09,post,Deduction questions,review,web,10,1
+2026-03-09,post,Deduction questions,review,iOS,4,1
+2026-03-09,post,Deduction questions,review,Android,3,0
+2026-02-24,pre,Printing & PDF,ticket,web,99,
+2026-02-24,pre,Printing & PDF,ticket,iOS,12,
+2026-02-24,pre,Printing & PDF,ticket,Android,12,
+2026-02-25,pre,Printing & PDF,ticket,web,99,
+2026-02-25,pre,Printing & PDF,ticket,iOS,12,
+2026-02-25,pre,Printing & PDF,ticket,Android,12,
+2026-02-26,pre,Printing & PDF,ticket,web,99,
+2026-02-26,pre,Printing & PDF,ticket,iOS,12,
+2026-02-26,pre,Printing & PDF,ticket,Android,12,
+2026-02-27,pre,Printing & PDF,ticket,web,99,
+2026-02-27,pre,Printing & PDF,ticket,iOS,12,
+2026-02-27,pre,Printing & PDF,ticket,Android,12,
+2026-02-28,pre,Printing & PDF,ticket,web,99,
+2026-02-28,pre,Printing & PDF,ticket,iOS,12,
+2026-02-28,pre,Printing & PDF,ticket,Android,12,
+2026-03-01,pre,Printing & PDF,ticket,web,99,
+2026-03-01,pre,Printing & PDF,ticket,iOS,12,
+2026-03-01,pre,Printing & PDF,ticket,Android,12,
+2026-03-02,pre,Printing & PDF,ticket,web,98,
+2026-03-02,pre,Printing & PDF,ticket,iOS,12,
+2026-03-02,pre,Printing & PDF,ticket,Android,12,
+2026-02-24,pre,Printing & PDF,review,web,8,3
+2026-02-24,pre,Printing & PDF,review,iOS,1,0
+2026-02-24,pre,Printing & PDF,review,Android,1,0
+2026-02-25,pre,Printing & PDF,review,web,8,3
+2026-02-25,pre,Printing & PDF,review,iOS,1,0
+2026-02-25,pre,Printing & PDF,review,Android,1,0
+2026-02-26,pre,Printing & PDF,review,web,8,3
+2026-02-26,pre,Printing & PDF,review,iOS,1,0
+2026-02-26,pre,Printing & PDF,review,Android,1,0
+2026-02-27,pre,Printing & PDF,review,web,8,3
+2026-02-27,pre,Printing & PDF,review,iOS,1,0
+2026-02-27,pre,Printing & PDF,review,Android,1,0
+2026-02-28,pre,Printing & PDF,review,web,8,3
+2026-02-28,pre,Printing & PDF,review,iOS,1,0
+2026-02-28,pre,Printing & PDF,review,Android,1,0
+2026-03-01,pre,Printing & PDF,review,web,8,3
+2026-03-01,pre,Printing & PDF,review,iOS,1,0
+2026-03-01,pre,Printing & PDF,review,Android,1,0
+2026-03-02,pre,Printing & PDF,review,web,8,2
+2026-03-02,pre,Printing & PDF,review,iOS,1,0
+2026-03-02,pre,Printing & PDF,review,Android,1,0
+2026-03-03,post,Printing & PDF,ticket,web,102,
+2026-03-03,post,Printing & PDF,ticket,iOS,13,
+2026-03-03,post,Printing & PDF,ticket,Android,13,
+2026-03-04,post,Printing & PDF,ticket,web,101,
+2026-03-04,post,Printing & PDF,ticket,iOS,13,
+2026-03-04,post,Printing & PDF,ticket,Android,13,
+2026-03-05,post,Printing & PDF,ticket,web,101,
+2026-03-05,post,Printing & PDF,ticket,iOS,13,
+2026-03-05,post,Printing & PDF,ticket,Android,13,
+2026-03-06,post,Printing & PDF,ticket,web,101,
+2026-03-06,post,Printing & PDF,ticket,iOS,13,
+2026-03-06,post,Printing & PDF,ticket,Android,13,
+2026-03-07,post,Printing & PDF,ticket,web,101,
+2026-03-07,post,Printing & PDF,ticket,iOS,13,
+2026-03-07,post,Printing & PDF,ticket,Android,13,
+2026-03-08,post,Printing & PDF,ticket,web,101,
+2026-03-08,post,Printing & PDF,ticket,iOS,13,
+2026-03-08,post,Printing & PDF,ticket,Android,13,
+2026-03-09,post,Printing & PDF,ticket,web,101,
+2026-03-09,post,Printing & PDF,ticket,iOS,13,
+2026-03-09,post,Printing & PDF,ticket,Android,13,
+2026-03-03,post,Printing & PDF,review,web,8,3
+2026-03-03,post,Printing & PDF,review,iOS,1,0
+2026-03-03,post,Printing & PDF,review,Android,1,0
+2026-03-04,post,Printing & PDF,review,web,8,3
+2026-03-04,post,Printing & PDF,review,iOS,1,0
+2026-03-04,post,Printing & PDF,review,Android,1,0
+2026-03-05,post,Printing & PDF,review,web,8,3
+2026-03-05,post,Printing & PDF,review,iOS,1,0
+2026-03-05,post,Printing & PDF,review,Android,1,0
+2026-03-06,post,Printing & PDF,review,web,8,3
+2026-03-06,post,Printing & PDF,review,iOS,1,0
+2026-03-06,post,Printing & PDF,review,Android,1,0
+2026-03-07,post,Printing & PDF,review,web,8,3
+2026-03-07,post,Printing & PDF,review,iOS,1,0
+2026-03-07,post,Printing & PDF,review,Android,1,0
+2026-03-08,post,Printing & PDF,review,web,8,3
+2026-03-08,post,Printing & PDF,review,iOS,1,0
+2026-03-08,post,Printing & PDF,review,Android,1,0
+2026-03-09,post,Printing & PDF,review,web,8,2
+2026-03-09,post,Printing & PDF,review,iOS,1,0
+2026-03-09,post,Printing & PDF,review,Android,1,0
+2026-02-24,pre,Other,ticket,web,34,
+2026-02-24,pre,Other,ticket,iOS,26,
+2026-02-24,pre,Other,ticket,Android,25,
+2026-02-25,pre,Other,ticket,web,34,
+2026-02-25,pre,Other,ticket,iOS,26,
+2026-02-25,pre,Other,ticket,Android,25,
+2026-02-26,pre,Other,ticket,web,34,
+2026-02-26,pre,Other,ticket,iOS,25,
+2026-02-26,pre,Other,ticket,Android,25,
+2026-02-27,pre,Other,ticket,web,34,
+2026-02-27,pre,Other,ticket,iOS,25,
+2026-02-27,pre,Other,ticket,Android,25,
+2026-02-28,pre,Other,ticket,web,34,
+2026-02-28,pre,Other,ticket,iOS,25,
+2026-02-28,pre,Other,ticket,Android,25,
+2026-03-01,pre,Other,ticket,web,34,
+2026-03-01,pre,Other,ticket,iOS,25,
+2026-03-01,pre,Other,ticket,Android,25,
+2026-03-02,pre,Other,ticket,web,34,
+2026-03-02,pre,Other,ticket,iOS,25,
+2026-03-02,pre,Other,ticket,Android,25,
+2026-02-24,pre,Other,review,web,3,1
+2026-02-24,pre,Other,review,iOS,3,1
+2026-02-24,pre,Other,review,Android,3,0
+2026-02-25,pre,Other,review,web,3,1
+2026-02-25,pre,Other,review,iOS,3,1
+2026-02-25,pre,Other,review,Android,3,0
+2026-02-26,pre,Other,review,web,3,1
+2026-02-26,pre,Other,review,iOS,3,1
+2026-02-26,pre,Other,review,Android,3,0
+2026-02-27,pre,Other,review,web,3,1
+2026-02-27,pre,Other,review,iOS,3,0
+2026-02-27,pre,Other,review,Android,3,0
+2026-02-28,pre,Other,review,web,3,1
+2026-02-28,pre,Other,review,iOS,3,0
+2026-02-28,pre,Other,review,Android,2,0
+2026-03-01,pre,Other,review,web,3,1
+2026-03-01,pre,Other,review,iOS,3,0
+2026-03-01,pre,Other,review,Android,2,0
+2026-03-02,pre,Other,review,web,3,1
+2026-03-02,pre,Other,review,iOS,3,0
+2026-03-02,pre,Other,review,Android,2,0
+2026-03-03,post,Other,ticket,web,34,
+2026-03-03,post,Other,ticket,iOS,26,
+2026-03-03,post,Other,ticket,Android,26,
+2026-03-04,post,Other,ticket,web,34,
+2026-03-04,post,Other,ticket,iOS,26,
+2026-03-04,post,Other,ticket,Android,26,
+2026-03-05,post,Other,ticket,web,34,
+2026-03-05,post,Other,ticket,iOS,26,
+2026-03-05,post,Other,ticket,Android,26,
+2026-03-06,post,Other,ticket,web,34,
+2026-03-06,post,Other,ticket,iOS,26,
+2026-03-06,post,Other,ticket,Android,26,
+2026-03-07,post,Other,ticket,web,34,
+2026-03-07,post,Other,ticket,iOS,26,
+2026-03-07,post,Other,ticket,Android,26,
+2026-03-08,post,Other,ticket,web,34,
+2026-03-08,post,Other,ticket,iOS,26,
+2026-03-08,post,Other,ticket,Android,25,
+2026-03-09,post,Other,ticket,web,34,
+2026-03-09,post,Other,ticket,iOS,26,
+2026-03-09,post,Other,ticket,Android,25,
+2026-03-03,post,Other,review,web,3,1
+2026-03-03,post,Other,review,iOS,3,1
+2026-03-03,post,Other,review,Android,3,0
+2026-03-04,post,Other,review,web,3,1
+2026-03-04,post,Other,review,iOS,3,1
+2026-03-04,post,Other,review,Android,3,0
+2026-03-05,post,Other,review,web,3,1
+2026-03-05,post,Other,review,iOS,3,1
+2026-03-05,post,Other,review,Android,3,0
+2026-03-06,post,Other,review,web,3,1
+2026-03-06,post,Other,review,iOS,3,0
+2026-03-06,post,Other,review,Android,3,0
+2026-03-07,post,Other,review,web,3,1
+2026-03-07,post,Other,review,iOS,3,0
+2026-03-07,post,Other,review,Android,2,0
+2026-03-08,post,Other,review,web,3,1
+2026-03-08,post,Other,review,iOS,3,0
+2026-03-08,post,Other,review,Android,2,0
+2026-03-09,post,Other,review,web,3,1
+2026-03-09,post,Other,review,iOS,3,0
+2026-03-09,post,Other,review,Android,2,0

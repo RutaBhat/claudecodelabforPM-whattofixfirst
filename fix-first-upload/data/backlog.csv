@@ -1,0 +1,5 @@
+issue,feedback_theme,fix,eng_weeks,team
+w2_photo_step,W-2 photo upload,Fix silent failure in Android W-2 photo capture (26.4 camera change),2,Mobile
+refund_status_repeat_views,Refund status unclear,Rewrite refund-status page: show the stage and the expected date,1,Post-filing
+sign_in_code_delay,Sign-in codes late,"Move sign-in codes to the new SMS provider, add an email fallback",4,Identity
+state_pricing_pause,State add-on pricing,"Show the state add-on price up front, before the state interview",3,Pricing & packaging
